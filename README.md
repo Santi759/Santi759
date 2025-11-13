@@ -20,6 +20,11 @@ Aquí están algunos de mis proyectos más representativos, que demuestran mi ca
 * **Temas Demostrados:** WebScraping, Manejo de datos con Pandas, Automatización de tareas.
 * (https://github.com/Santi759/enargas_scraper.git)
 
+### 2. [Academia.java]
+* **Descripción:** Es una simulación de una Academia, hecha con lombok y JPA
+* **Temas Demostrados:** Desarrollo de back-end con Java y conexión  con base de datos con JPA
+* [**VER REPOSITORIO**] https://github.com/Santi759/Academia.git
+
 ### 2. [Ecommerce PetaByte]
 * **Descripción:** PetaByte es un ecommerce de componentes de PC, con un gran uso de Spingboot para el back-end y con una interfaz hecha con React, muy bien diseñada
 * **Temas Demostrados:** Desarrollo de api, Base de datos Integrada (MySQL), Seguridad informatica con JWToken
