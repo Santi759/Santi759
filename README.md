@@ -27,8 +27,8 @@ Aquí están algunos de mis proyectos más representativos, que demuestran mi ca
 
 ### 2. [Ecommerce PetaByte]
 * **Descripción:** PetaByte es un ecommerce de componentes de PC, con un gran uso de Spingboot para el back-end y con una interfaz hecha con React, muy bien diseñada
-* **Temas Demostrados:** Desarrollo de api, Base de datos Integrada (MySQL), Seguridad informatica con JWToken
-* [**VER REPOSITORIO**](https://github.com/Santi759/[nombre-del-repo])
+* **Temas Demostrados:** Desarrollo de api, Base de datos Integrada (MySQL), Seguridad informatica con JWToken. Todavía no está finalizado pero pronto estara para visualizarlo y probarlo
+
 
 
 ## 📧 Hablemos
